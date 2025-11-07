@@ -1,0 +1,32 @@
+[
+  {
+    "front_text": "カレンダー",
+    "back_text": "暦（こよみ）",
+    "front_img": "assets/front_calendar.png",
+    "back_img": "assets/back_koyomi.png"
+  },
+  {
+    "front_text": "コンビニ",
+    "back_text": "よろず屋",
+    "front_img": "assets/front_conbini.png",
+    "back_img": "assets/back_yorozuya.png"
+  },
+  {
+    "front_text": "スケジュール",
+    "back_text": "予定表",
+    "front_img": "assets/front_schedule.png",
+    "back_img": "assets/back_yoteihyo.png"
+  },
+  {
+    "front_text": "ベビーカー",
+    "back_text": "乳母車（うばぐるま）",
+    "front_img": "assets/front_babycar.png",
+    "back_img": "assets/back_ubaguruma.png"
+  },
+  {
+    "front_text": "カフェ",
+    "back_text": "喫茶店",
+    "front_img": "assets/front_cafe.png",
+    "back_img": "assets/back_kissaten.png"
+  }
+]
